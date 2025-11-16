@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Sala Cinéfila</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+
+<body>
+  <!-- Contenedor raíz para sticky footer -->
+  <div class="page">
+    <!-- Header fijo -->
+    <header class="header" id="top">
+      <div class="brand">
+        <!-- Reemplaza por tu logo si cambia el nombre o ruta -->
+        <a href="#top" class="logo-wrap" aria-label="Inicio">
+          <img src="./img/Logo - La Sala Cinéfila.png" alt="La Sala Cinéfila" class="logo" />
+        </a>
+        <span class="site-name">La sala Cinéfila</span>
+      </div>
+
+      <!-- Botón hamburguesa (visible en mobile) -->
+      <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+
+      <!-- Navegación -->
+      <nav class="nav">
+        <ul id="navLinks" class="nav-links">
+          <li><a href="#novedades">Novedades</a></li>
+          <li><a href="#tendencias">Tendencias</a></li>
+          <li><a href="#series">Series</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main">
+      <!-- NOVEDADES -->
+      <section id="novedades" class="section novedades" aria-labelledby="novedades-title">
+        <h2 id="novedades-title" class="section-title">Novedades</h2>
+
+        <div class="novedades-wrap">
+          <figure class="novedad-media">
+            <img src="./img/Peliculas/MISSION-IMPOSIBLE-7.jpg"
+              alt="Poster Mision Imposible - Sentencia Final 2025" class="media" loading="lazy" />
+          </figure>
+
+          <div class="novedad-info">
+            <h3 class="novedad-title">
+              Mision Imposible - Sentencia Final 2025: <span class="Mision"></span>
+            </h3>
+
+            <p class="novedad-desc">
+              Cada elección, cada misión, ha conducido a esto.
+              <br /><br />
+              <strong>Protagonista</strong> — Tom Cruise en Accion.
+              <br /><br />
+              <strong>Año 2025</strong> — El agente Ethan Hunt continúa su misión de impedir que Gabriel controle el
+              tecnológicamente omnipotente programa de IA conocido como "the Entity".
+            </p>
+
+            <ul class="tags">
+              <li>Accion</li>
+              <li>Aventura</li>
+              <li>Suspenso</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TENDENCIAS -->
+      <section id="tendencias" class="section tendencias" aria-labelledby="tendencias-title">
+        <h2 id="tendencias-title" class="section-title">Tendencias</h2>
+        <div class="cards">
+          <!-- Card 1 -->
+          <article class="card">
+            <span class="badge">#1</span>
+            <img src="./img/Peliculas/The Running Man (2025).png" alt="El Sobreviviente" class="card-img"
+              loading="lazy" />
+            <div class="card-body">
+              <h3 class="card-title">El Sobreviviente 2025</h3>
+              <a class="btn" href="https://www.youtube.com/watch?v=CJMcKasSADY" target="_blank" rel="noopener">
+                Ver Trailer
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <span class="badge">#2</span>
+            <img src="./img/Peliculas/Batman - El caballero oscuro (2008).png" alt=" 
+              Batman El caballero oscuro (2008)" class="card-img" loading="lazy" />
+            <div class="card-body">
+              <h3 class="card-title">Batman - El caballero oscuro (2008)</h3>
+              <a class="btn" href="https://www.youtube.com/watch?v=kj7urtvmwrY" target="_blank" rel="noopener">
+                Ver Trailer
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <span class="badge">#3</span>
+            <img src="./img/Peliculas/Los Vengadores 2012.png" alt="Los Vengadores 2012" class="card-img" loading="lazy" />
+            <div class="card-body">
+              <h3 class="card-title">Los Vengadores 2012</h3>
+              <a class="btn" href="https://www.youtube.com/watch?v=yNXfOOL8824" target="_blank" rel="noopener">
+                Ver Trailer
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SERIES -->
+      <section id="series" class="section series" aria-labelledby="series-title">
+        <h2 id="series-title" class="section-title">Series</h2>
+
+        <h3 class="subsection-title">— Sci-Fi & Fantasia, Misterio, Accion y aventura. —</h3>
+        <div class="series-grid">
+          <a class="serie" href="https://www.youtube.com/watch?v=7ELd3aoH_fc" target="_blank" rel="noopener">
+            <img src="./img/Series/Stranger Things (2016).png" alt="Stranger Things (2016)" loading="lazy" />
+            <span>Stranger Things (2016)</span>
+          </a>
+          <a class="serie" href="https://www.youtube.com/watch?v=6MKBgWP0mRs" target="_blank" rel="noopener">
+            <img src="./img/Series/Ley y orden - Unidad de Víctimas Especiales (1999).png" alt="La ley y el orden" loading="lazy" />
+            <span>La ley y el orden</span>
+          </a>
+          <a class="serie" href="https://www.youtube.com/watch?v=IGhUgKxiyO4" target="_blank" rel="noopener">
+            <img src="./img/Series/Vikingos.png" alt="Vikingos" loading="lazy" />
+            <span>Vikingos</span>
+          </a>
+          <a class="serie" href="https://www.youtube.com/watch?v=hQTWugGHM6o" target="_blank" rel="noopener">
+            <img src="./img/Series/The Flash 2025.png" alt="Flash" loading="lazy" />
+            <span>Flash</span>
+          </a>
+        </div>
+
+        <h3 class="subsection-title">— Familia —</h3>
+        <div class="series-grid">
+          <a class="serie" href="https://www.youtube.com/watch?v=zrINYriISDM" target="_blank" rel="noopener">
+            <img src="./img/Series/Los Simpson (1989).png" alt="Los Simpson" loading="lazy" />
+            <span>Los Simpson</span>
+          </a>
+          <a class="serie" href="https://www.youtube.com/watch?v=n6jg3oS9g64" target="_blank" rel="noopener">
+            <img src="./img/Series/The Office (2005).png" alt="The Office (2005)" loading="lazy" />
+            <span>The Office (2005)</span>
+          </a>
+          <a class="serie" href="https://www.youtube.com/watch?v=SuVa_hWPIYA" target="_blank" rel="noopener">
+            <img src="./img/Series/Friends (1994).png" alt="Friends (1994)" loading="lazy" />
+            <span>Friends</span>
+          </a>
+          <a class="serie" href="https://www.youtube.com/watch?v=9O8HX3KA5Y4" target="_blank" rel="noopener">
+            <img src="./img/Series/Dos hombres y medio (2003).png" alt="Dos hombres y medio (2003)" loading="lazy" />
+            <span>Dos hombres y medio (2003)</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section id="contacto" class="section contacto" aria-labelledby="contacto-title">
+        <h2 id="contacto-title" class="section-title">Contacto</h2>
+        <form class="form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" placeholder="Tu nombre" required />
+            <small class="error" data-for="name"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required />
+            <small class="error" data-for="email"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+            <small class="error" data-for="message"></small>
+          </div>
+
+          <button type="submit" class="btn">Enviar</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer pegado abajo -->
+    <footer class="footer">
+      <p>Agustin Benvenutto  — 2025</p>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
